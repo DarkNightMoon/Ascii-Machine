@@ -20,7 +20,7 @@ powershell -ExecutionPolicy Bypass -File scripts\build-windows.ps1 -Package
 
 ## FFmpeg for the Windows package
 
-Place a Windows x64 static build of FFmpeg at `.tools\ffmpeg\bin\ffmpeg.exe` (for example the "essentials" release from the FFmpeg build linked on ffmpeg.org; FFmpeg is LGPL/GPL depending on build, ship its licence next to it). Optionally also `.tools\ffmpeg\bin\ffprobe.exe`. The application discovers it at runtime in `ffmpeg\` next to `glyph.exe` (`glyph_media::video::ffmpeg_path`), from `GLYPH_FFMPEG`, or on `PATH`; the package step copies `ffmpeg\` beside the executable so no environment variable is needed.
+Place a Windows x64 static build of FFmpeg at `.tools\ffmpeg\bin\ffmpeg.exe` (for example the "essentials" release from the FFmpeg build linked on ffmpeg.org; FFmpeg's licence depends on the exact build configuration. Copy the licence/copyright files supplied with that exact build (typically named LICENSE* or COPYING*) somewhere under .tools\\ffmpeg\\; packaging refuses to bundle ffmpeg.exe if none are found and places them under ffmpeg\\licenses\\ in the release). Optionally also `.tools\ffmpeg\bin\ffprobe.exe`. The application discovers it at runtime in `ffmpeg\` next to `glyph.exe` (`glyph_media::video::ffmpeg_path`), from `GLYPH_FFMPEG`, or on `PATH`; the package step copies `ffmpeg\` beside the executable so no environment variable is needed.
 
 ## Package layout
 
