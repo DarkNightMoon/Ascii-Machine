@@ -1,0 +1,20 @@
+[package]
+name = "glyph-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "glyph-bench"
+path = "src/main.rs"
+
+[dependencies]
+glyph-core.workspace = true
+glyph-effects.workspace = true
+glyph-render.workspace = true
+glyph-export.workspace = true
+glyph-media.workspace = true
+serde.workspace = true
+serde_json.workspace = true

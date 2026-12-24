@@ -1,0 +1,62 @@
+[workspace]
+resolver = "2"
+members = ["crates/*", "apps/glyph-desktop", "tests/suite", "benchmarks/bench"]
+default-members = [
+    "crates/glyph-core",
+    "crates/glyph-effects",
+    "crates/glyph-render",
+    "crates/glyph-media",
+    "crates/glyph-export",
+    "crates/glyph-flow",
+    "crates/glyph-project",
+    "crates/glyph-ai",
+    "crates/glyph-presets",
+    "crates/glyph-assets",
+    "crates/glyph-gpui-bridge",
+    "apps/glyph-desktop",
+]
+exclude = [".tools", ".refcache", "vendor-tools"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+rust-version = "1.85"
+
+[workspace.dependencies]
+glyph-core = { path = "crates/glyph-core" }
+glyph-effects = { path = "crates/glyph-effects" }
+glyph-render = { path = "crates/glyph-render" }
+glyph-media = { path = "crates/glyph-media" }
+glyph-export = { path = "crates/glyph-export" }
+glyph-flow = { path = "crates/glyph-flow" }
+glyph-project = { path = "crates/glyph-project" }
+glyph-ai = { path = "crates/glyph-ai" }
+glyph-presets = { path = "crates/glyph-presets" }
+glyph-assets = { path = "crates/glyph-assets" }
+glyph-gpui-bridge = { path = "crates/glyph-gpui-bridge" }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+png = "0.18"
+fontdue = "0.9"
+gif = "0.14"
+rusqlite = { version = "0.37", features = ["bundled"] }
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+bytemuck = { version = "1", features = ["derive"] }
+wgpu = { version = "27", default-features = false, features = ["wgsl", "vulkan", "dx12", "noop"] }
+pollster = "0.4"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "bmp", "tiff", "webp", "gif"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

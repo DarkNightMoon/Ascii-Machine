@@ -1,0 +1,146 @@
+[
+  {
+    "name": "render.all_91_modes",
+    "detail": "320x240, default params",
+    "runs": 1,
+    "median_ms": 636.2390710000003,
+    "p95_ms": 20.055561,
+    "unit": "ms total"
+  },
+  {
+    "name": "render.per_mode_median",
+    "detail": "320x240, default params",
+    "runs": 1,
+    "median_ms": 4.437091,
+    "p95_ms": 20.055561,
+    "unit": "ms/mode"
+  },
+  {
+    "name": "render.slowest.radialblur",
+    "detail": "320x240, default params",
+    "runs": 1,
+    "median_ms": 46.926534,
+    "p95_ms": 46.926534,
+    "unit": "ms"
+  },
+  {
+    "name": "render.slowest.characters",
+    "detail": "320x240, default params",
+    "runs": 1,
+    "median_ms": 43.824072,
+    "p95_ms": 43.824072,
+    "unit": "ms"
+  },
+  {
+    "name": "render.slowest.edgeglow",
+    "detail": "320x240, default params",
+    "runs": 1,
+    "median_ms": 27.833783,
+    "p95_ms": 27.833783,
+    "unit": "ms"
+  },
+  {
+    "name": "render.slowest.flowfield",
+    "detail": "320x240, default params",
+    "runs": 1,
+    "median_ms": 25.854803,
+    "p95_ms": 25.854803,
+    "unit": "ms"
+  },
+  {
+    "name": "render.slowest.asciiStudio",
+    "detail": "320x240, default params",
+    "runs": 1,
+    "median_ms": 20.055561,
+    "p95_ms": 20.055561,
+    "unit": "ms"
+  },
+  {
+    "name": "pipeline.characters",
+    "detail": "1280x720, empty post fx",
+    "runs": 3,
+    "median_ms": 98.916449,
+    "p95_ms": 143.918224,
+    "unit": "ms"
+  },
+  {
+    "name": "pipeline.block-chars",
+    "detail": "1280x720, empty post fx",
+    "runs": 3,
+    "median_ms": 98.480847,
+    "p95_ms": 98.90610699999999,
+    "unit": "ms"
+  },
+  {
+    "name": "pipeline.halftone",
+    "detail": "1280x720, empty post fx",
+    "runs": 3,
+    "median_ms": 23.219902,
+    "p95_ms": 23.366532,
+    "unit": "ms"
+  },
+  {
+    "name": "pipeline.pixelsort",
+    "detail": "1280x720, empty post fx",
+    "runs": 3,
+    "median_ms": 15.223182,
+    "p95_ms": 15.315430999999998,
+    "unit": "ms"
+  },
+  {
+    "name": "pipeline.shatter",
+    "detail": "1280x720, empty post fx",
+    "runs": 3,
+    "median_ms": 61.457395,
+    "p95_ms": 61.750915000000006,
+    "unit": "ms"
+  },
+  {
+    "name": "export.still.png",
+    "detail": "1920x1080, 1x",
+    "runs": 2,
+    "median_ms": 724.9231445,
+    "p95_ms": 752.0838560000001,
+    "unit": "ms"
+  },
+  {
+    "name": "export.still.jpeg",
+    "detail": "1920x1080, 1x",
+    "runs": 2,
+    "median_ms": 435.02507,
+    "p95_ms": 439.024567,
+    "unit": "ms"
+  },
+  {
+    "name": "export.still.webp",
+    "detail": "1920x1080, 1x",
+    "runs": 2,
+    "median_ms": 381.999279,
+    "p95_ms": 384.794621,
+    "unit": "ms"
+  },
+  {
+    "name": "export.gif",
+    "detail": "480x360, 1s @12fps",
+    "runs": 1,
+    "median_ms": 449.271067,
+    "p95_ms": 449.271067,
+    "unit": "ms"
+  },
+  {
+    "name": "export.mp4",
+    "detail": "640x360, 1s @24fps",
+    "runs": 1,
+    "median_ms": 563.096397,
+    "p95_ms": 563.096397,
+    "unit": "ms"
+  },
+  {
+    "name": "pipeline.16_post_fx",
+    "detail": "640x360, all free effects",
+    "runs": 3,
+    "median_ms": 125.291545,
+    "p95_ms": 125.540605,
+    "unit": "ms"
+  }
+]

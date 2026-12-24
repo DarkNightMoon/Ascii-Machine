@@ -1,0 +1,20 @@
+[package]
+name = "glyph-gpui-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+glyph-core.workspace = true
+glyph-effects.workspace = true
+glyph-render.workspace = true
+glyph-media.workspace = true
+glyph-export.workspace = true
+glyph-project.workspace = true
+glyph-flow.workspace = true
+glyph-presets.workspace = true
+glyph-ai.workspace = true
+glyph-assets.workspace = true
+serde.workspace = true
+serde_json.workspace = true

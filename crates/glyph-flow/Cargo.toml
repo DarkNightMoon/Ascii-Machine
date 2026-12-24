@@ -1,0 +1,14 @@
+[package]
+name = "glyph-flow"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+glyph-core.workspace = true
+glyph-effects.workspace = true
+glyph-render.workspace = true
+glyph-presets.workspace = true
+serde.workspace = true
+serde_json.workspace = true

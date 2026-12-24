@@ -1,0 +1,25 @@
+[package]
+name = "glyph-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "GLYPH desktop application (GPUI, Windows native)"
+
+[[bin]]
+name = "glyph"
+path = "src/main.rs"
+
+[dependencies]
+glyph-gpui-bridge.workspace = true
+glyph-core.workspace = true
+glyph-effects.workspace = true
+glyph-flow.workspace = true
+glyph-media.workspace = true
+glyph-export.workspace = true
+glyph-project.workspace = true
+glyph-presets.workspace = true
+serde_json.workspace = true
+image.workspace = true
+gpui = "0.3.0"
+gpui_platform = { version = "0.3.0", default-features = false }
