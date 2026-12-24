@@ -39,7 +39,12 @@ function Add-Result([string]$Name, [bool]$Ok, [string]$Detail) {
 }
 
 function Invoke-Smoke([string]$Name, [string[]]$Arguments, [int]$TimeoutSec = 60) {
-    $p = Start-Process -FilePath $Exe -ArgumentList $Arguments -PassThru -WindowStyle Minimized
+    # Start-Process joins ArgumentList into one command-line string; quote paths
+    # containing spaces so temp/user profile directories remain valid arguments.
+    $quotedArguments = @($Arguments | ForEach-Object {
+        if ($_ -match '\s') { '"' + $_.Replace('"', '\\"') + '"' } else { $_ }
+    })
+    $p = Start-Process -FilePath $Exe -ArgumentList $quotedArguments -PassThru -WindowStyle Minimized
     if (-not $p.WaitForExit($TimeoutSec * 1000)) {
         try { $p.Kill() } catch {}
         Add-Result $Name $false "timed out after $TimeoutSec s"
