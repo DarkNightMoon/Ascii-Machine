@@ -43,9 +43,9 @@ if ($LASTEXITCODE -ne 0) { throw "rustup target add $target failed" }
 if (-not $SkipTests) {
     cargo fmt --check
     if ($LASTEXITCODE -ne 0) { throw 'cargo fmt --check failed' }
-    cargo clippy --workspace --all-targets -- -D warnings
+    cargo clippy -j 2 --workspace --all-targets -- -D warnings
     if ($LASTEXITCODE -ne 0) { throw 'cargo clippy failed' }
-    cargo test --workspace
+    cargo test -j 2 --workspace
     if ($LASTEXITCODE -ne 0) { throw 'cargo test failed' }
 }
 
